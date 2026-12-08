@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Piyush Soni, IIT Bombay, CTO at HATCH. Python, Django and LLM apps.">
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in .6s ease-out both}
+.d1{animation-delay:.2s}.d2{animation-delay:.7s}.d3{animation-delay:1.2s}.d4{animation-delay:1.7s}
+.cur{animation:blink 1s steps(1) infinite}
+.glow{animation:drift 9s ease-in-out infinite alternate}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{from{transform:translateX(-70px)}to{transform:translateX(50px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#58d9f7"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#7c5cff" stop-opacity=".35"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="360" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="360" fill="#0d1117"/>
+<ellipse class="glow" cx="940" cy="190" rx="430" ry="260" fill="url(#halo)"/>
+<rect width="1200" height="48" fill="#161b22"/>
+<circle cx="28" cy="24" r="7" fill="#ff5f56"/><circle cx="52" cy="24" r="7" fill="#ffbd2e"/><circle cx="76" cy="24" r="7" fill="#27c93f"/>
+<text class="mono" x="600" y="30" text-anchor="middle" font-size="15" fill="#8b949e">piyush@iitb: ~</text>
+<rect x="720" y="92" width="420" height="224" rx="12" fill="#161b22" fill-opacity=".85" stroke="#30363d"/>
+<text class="mono" x="754" y="134" font-size="19" fill="#e6edf3"><tspan fill="#ff7b72">me</tspan> = {</text>
+<g class="in d1"><text class="mono" x="754" y="170" font-size="19" fill="#e6edf3" xml:space="preserve">    <tspan fill="#7ee787">"role"</tspan>: <tspan fill="#a5d6ff">"CTO @ HATCH"</tspan>,</text></g>
+<g class="in d2"><text class="mono" x="754" y="204" font-size="19" fill="#e6edf3" xml:space="preserve">    <tspan fill="#7ee787">"builds"</tspan>: <tspan fill="#a5d6ff">"LLM apps"</tspan>,</text></g>
+<g class="in d3"><text class="mono" x="754" y="238" font-size="19" fill="#e6edf3" xml:space="preserve">    <tspan fill="#7ee787">"stack"</tspan>: <tspan fill="#a5d6ff">"Django"</tspan>,</text></g>
+<g class="in d4"><text class="mono" x="754" y="272" font-size="19" fill="#e6edf3" xml:space="preserve">    <tspan fill="#7ee787">"open_to"</tspan>: <tspan fill="#a5d6ff">"SDE roles"</tspan>,</text></g>
+<text class="mono" x="754" y="300" font-size="19" fill="#e6edf3">}</text>
+<g class="in d1"><text class="mono" x="64" y="102" font-size="20" fill="#8b949e"><tspan fill="#27c93f">$</tspan> whoami</text></g>
+<g class="in d2"><text class="sans" x="60" y="184" font-size="76" font-weight="800" fill="url(#name)">Piyush Soni</text></g>
+<g class="in d3"><text class="sans" x="64" y="230" font-size="26" fill="#e6edf3">IIT Bombay  ·  CTO @ HATCH</text></g>
+<g class="in d4"><text class="mono" x="64" y="300" font-size="20" fill="#8b949e"><tspan fill="#27c93f">$</tspan> echo "Python · Django · LLM apps"</text><rect class="cur" x="492" y="282" width="11" height="22" fill="#58d9f7"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#30363d"/>
+</svg>
