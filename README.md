@@ -46,13 +46,13 @@ A GPT-3.5 chat app built with Django. Sign up, log in, ask away, and your conver
 </table>
 
 
-## 📊 GitHub Activity
+## 📊 Activity
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="180" alt="GitHub Statistics"/>
-<img src="./profile/top-langs.svg" height="180" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=piyushsoni813&theme=github_dark" height="170" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushsoni813&theme=github_dark" height="170" alt="Top languages"/>
 
-<img src="https://github.pumbas.net/api/contributions/piyushsoni813" width="95%" alt="GitHub Contributions Graph"/>
+<img src="https://streak-stats.demolab.com?user=piyushsoni813&theme=github_dark&hide_border=true" width="65%" alt="Contribution streak"/>
 
 </div>
